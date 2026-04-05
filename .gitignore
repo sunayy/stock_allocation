@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# Kotlin / Gradle
+**/build/
+**/.gradle/
+kotlin/.gradle-home/
+
+# Lean / Lake
+lean/.lake/
+lean/.elan/
