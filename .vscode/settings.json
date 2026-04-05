@@ -1,0 +1,12 @@
+{
+  "vscode-mcp-server.defaultEnabled": true,
+  "vscode-mcp-server.port": 3000,
+  "vscode-mcp-server.host": "127.0.0.1",
+  "vscode-mcp-server.enabledTools": {
+    "file": false,
+    "edit": false,
+    "shell": false,
+    "diagnostics": true,
+    "symbol": true
+  }
+}
